@@ -21,6 +21,11 @@ Since functions aren't allowed to access or modify any outside values, there is 
 Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing.
 The dynamic type system helps to lower memory costs by using data types efficiently.
 
+## Case Sensitivity
+Funk is a case insensitive language in all respects, from reserved words to variables. That is to say, `IF` is equivalent to the reserved word `if` and `int x = 1; int X = x;` would throw an error since `X` was already defined.
+
+> Thoughts? - Jordan
+
 ## Reserved Words
 
 ### Conditional
