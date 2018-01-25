@@ -19,6 +19,8 @@ The dynamic type system helps to lower memory costs by using data types efficien
 
 ### Conditional
 - `if`, `else if`, `then`
+- `for`
+- `while`
 
 > Is `then` necessary since we are going to utilize `{ }`? - Jordan
 
@@ -40,6 +42,7 @@ Type for holding datasets
 ## Operators
 
 ### Arithmetic
+- `=`
 - `+`, `+=`
 - `-`, `-=`
 - `*`, `*=`
@@ -49,10 +52,10 @@ Type for holding datasets
 
 > Are you guys okay with utilizing an exponent feature? - Jordan
 
-### Assignment and Comparators
-- `=`
+### Comparators
+- `==`, `!=`
 - `>`, `>=`
 - `<`, `<=`
-- `==`, `!=`
+- `||`, `&&`
 
  
