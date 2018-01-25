@@ -33,6 +33,9 @@ Funk is a case insensitive language in all respects, from reserved words to vari
 
 ### Conditional
 - `if`, `else if`, `then`
+- `switch`, `break`
+
+### Looping
 - `for`
 - `while`
 
