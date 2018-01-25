@@ -58,4 +58,8 @@ Type for holding datasets
 - `<`, `<=`
 - `||`, `&&`
 
- 
+### Miscellaneous
+- `{}`
+- `()`
+- `[]`
+- `;`
