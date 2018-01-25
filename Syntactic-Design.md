@@ -1,9 +1,9 @@
 ## Variables
 ### Immutability
-Since Funk is a purely functional language, any type variable is immutable (think of "const" in C++).
+Since Funk is a purely functional language, any type variable is immutable (think of `const` in C++).
 
-### L-Value Access (Memory / Address Access)
-Funk has no design space for any kind of reference / pointer system, since having access to memory that is outside of the function would cause that function to no longer be pure.
+### L-Value Access (Memory/Address Access)
+Funk has no design space for any kind of reference/pointer system, since having access to memory that is outside of the function would cause that function to no longer be pure.
 Access to memory only inside of the function wouldn't serve enough of a purpose to warrant implementation, especially since variables are immutable by nature.
 
 ## Scoping
@@ -19,6 +19,8 @@ The dynamic type system helps to lower memory costs by using data types efficien
 ### Conditional
 - `if`, `else if`, `then`
 
+> Is `then` necessary since we are going to utilize `{ }`? - Jordan
+
 ### General
 
 #### Primitive Types
@@ -30,7 +32,9 @@ The dynamic type system helps to lower memory costs by using data types efficien
 ### Data Processing
 - `table`
 
-  Type for holding datasets
+Type for holding datasets
+
+> How will `table` work? Like a matrix/multi-dimensional array? We should probably include descriptions for unfamiliar data types. - Jordan
 
 ## Operators
 
@@ -41,6 +45,8 @@ The dynamic type system helps to lower memory costs by using data types efficien
 - `/`, `/=`
 - `%`, `%=`
 - `^`, `^=`
+
+> Are you guys okay with utilizing an exponent feature? - Jordan
 
 ### Assignment and Comparators
 - `=`
