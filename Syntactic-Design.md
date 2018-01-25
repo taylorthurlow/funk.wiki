@@ -44,6 +44,6 @@ The dynamic type system helps to lower memory costs by using data types efficien
 - `=`
 - `>`, `>=`
 - `<`, `<=`
-- `==`
+- `==`, `!=`
 
  
