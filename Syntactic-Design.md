@@ -6,7 +6,8 @@ Since Funk is a purely functional language, any type variable is immutable (thin
 Funk has no design space for any kind of reference/pointer system, since having access to memory that is outside of the function would cause that function to no longer be pure.
 Access to memory only inside of the function wouldn't serve enough of a purpose to warrant implementation, especially since variables are immutable by nature.
 
-## Scoping
+## Functions
+### Scoping
 As a purely functional language, each function exists in its own scope, one that is outside of the global scope. 
 Since functions aren't allowed to access or modify any outside values, there is no need for them to have such values in scope.
 
