@@ -14,7 +14,7 @@ Since functions aren't allowed to access or modify any outside values, there is 
 `funk` is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing.
 The dynamic type system helps to lower memory costs by using data types efficiently.
 
-## Some Reserved Words in Funk
+## Reserved Words
 
 ### Conditional
 - `if`, `else if`, `then`
@@ -32,13 +32,15 @@ The dynamic type system helps to lower memory costs by using data types efficien
 
   Type for holding datasets
 
-## Some Operators
+## Operators
 
 ### Arithmetic
 - `+`, `+=`
 - `-`, `-=`
 - `*`, `*=`
 - `/`, `/=`
+- `%`, `%=`
+- `^`, `^=`
 
 ### Assignment and Comparators
 - `=`
