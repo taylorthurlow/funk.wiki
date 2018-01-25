@@ -21,8 +21,15 @@ The dynamic type system helps to lower memory costs by using data types efficien
 
 ### General
 
-### Data Processing
+#### Primitive Types
+-int, short, long
+-float, double
+-char
+-bool
 
+### Data Processing
+- table
+  Type for holding datasets
 
 ## Some Operators
 
