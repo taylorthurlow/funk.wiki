@@ -17,6 +17,9 @@ Since functions aren't allowed to access or modify any outside values, there is 
 ### Definition
 > What syntax did you guys want to use for defining functions? I was thinking that since we are using a dynamically typed language, we could do what Python does and simply use the keyword `func` and have it look something like `func some_function(var1, var2, var3)`. - Jordan
 
+### Calling
+A Funk function is called simply by its name and parameters. For example, a function defined `func add(x, y){return x + y;}` would be called using `add(a,b)` and acted upon as the data type it returns.
+
 ## Type System
 Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing.
 The dynamic type system helps to lower memory costs by using data types efficiently.
@@ -69,8 +72,12 @@ Type for holding datasets
 - `<`, `<=`
 - `||`, `&&`
 
-### Miscellaneous
+### Scope
 - `{}`
-- `()`
-- `[]`
 - `;`
+
+### Grouping
+- `()`
+
+### Indexing
+- `[]`
