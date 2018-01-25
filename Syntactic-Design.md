@@ -63,6 +63,7 @@ Type for holding datasets
 - `/`, `/=`
 - `%`, `%=`
 - `^`, `^=`
+- `()`
 
 > Are you guys okay with utilizing an exponent feature? - Jordan
 
@@ -70,13 +71,13 @@ Type for holding datasets
 - `==`, `!=`
 - `>`, `>=`
 - `<`, `<=`
-- `||`, `&&`
+- `&&`, `||`
 
 ### Scope
 - `{}`
 - `;`
 
-### Grouping
+### Parameter Notation
 - `()`
 
 ### Indexing
