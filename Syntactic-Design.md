@@ -29,6 +29,7 @@ The dynamic type system helps to lower memory costs by using data types efficien
 
 ### Data Processing
 - `table`
+
   Type for holding datasets
 
 ## Some Operators
