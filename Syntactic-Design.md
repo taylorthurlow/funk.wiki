@@ -7,7 +7,7 @@ Funk has no design space for any kind of reference/pointer system, since having 
 Access to memory only inside of the function wouldn't serve enough of a purpose to warrant implementation, especially since variables are immutable by nature.
 
 ### Initialization
-> Should we require data type to be declared (`int x = 1`) or not (`x = 1`)? Also, since variables are immutable, should we require variables to be initialized immediately (`int x = 1`) or not (`int x`)? - Jordan
+Funk allows for the definition of variables without the need to indicate a data type. However, because variables are immutable, they must be initialized immediately.
 
 ## Functions
 ### Scoping
@@ -15,7 +15,7 @@ As a purely functional language, each function exists in its own scope, one that
 Since functions aren't allowed to access or modify any outside values, there is no need for them to have such values in scope.
 
 ### Definition
-> What syntax did you guys want to use for defining functions? I was thinking that since we are using a dynamically typed language, we could do what Python does and simply use the keyword `func` and have it look something like `func some_function(var1, var2, var3)`. - Jordan
+Because Funk uses dynamic typing, function definition is fairly simple. Instead of being identified by a return type, they are identified by the keyword `func`. Furthermore, parameter types do not need to be specified. Example: `func add(x, y)`
 
 ### Calling
 A Funk function is called simply by its name and parameters. For example, a function defined 
@@ -39,8 +39,6 @@ That is to say, `IF` is equivalent to the reserved word `if`.
 
 `int x = 1; int X = x;` would throw an error since `X` was already defined.
 
-> Thoughts? - Jordan
-
 ## Reserved Words
 
 ### Conditional
@@ -61,15 +59,7 @@ That is to say, `IF` is equivalent to the reserved word `if`.
 - `bool`
 
 ### Data Processing
-- 'list'
->Remove if we only want arrays these maybe? -Phillip
-- `table`
-
-
-Type for holding datasets
-
-> How will `table` work? Like a matrix/multi-dimensional array? We should probably include descriptions for unfamiliar data types. - Jordan
-
+- `table` : Type for holding data sets
 
 > A table functions as a multi-dimensional array and is declared by the format table foo = ({row},{col}) where row and column are ....
 
@@ -83,7 +73,7 @@ Type for holding datasets
 - `/`, `/=` : Division / Division Assignment
 - `%`, `%=` : Modulo / Modulo Assignment
 - `^`, `^=` : Exponent / Exponent Assignment
-- `()`
+- `()`      : Grouping
 
 > Are you guys okay with utilizing an exponent feature? - Jordan
 
@@ -97,11 +87,11 @@ Type for holding datasets
 - `!`       : Logical Not
 
 ### Scope
-- `{}`
-- `;`
+- `{}` : Function and Conditional Scope Identifier
+- `;`  : Newline Indicator
 
 ### Parameter Notation
-- `()`
+- `()` : Parameter Space
 
 ### Indexing
-- `[]`
+- `[]` : Notation for data indices
