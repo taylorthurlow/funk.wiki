@@ -50,11 +50,15 @@ Funk is a case insensitive language in all respects, from reserved words to vari
 - `bool`
 
 ### Data Processing
+- 'list'
+>Remove if we only want arrays these maybe? -Phillip
 - `table`
+
 
 Type for holding datasets
 
 > How will `table` work? Like a matrix/multi-dimensional array? We should probably include descriptions for unfamiliar data types. - Jordan
+> A table functions as a multi-dimensional array and is declared by the format table foo = ({row},{col}) where row and column are ....
 
 ## Operators
 
