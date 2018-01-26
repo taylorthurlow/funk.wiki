@@ -44,14 +44,13 @@ That is to say, `IF` is equivalent to the reserved word `if`.
 ## Reserved Words
 
 ### Conditional
-- `if`, `else if`, `then`
+- `if`, `else if`
 - `switch`, `break`
 
 ### Looping
 - `for`
 - `while`
 
-> Is `then` necessary since we are going to utilize `{ }`? - Jordan
 
 ### General
 
