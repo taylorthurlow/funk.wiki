@@ -26,7 +26,7 @@ would be called using
 
 `add(a,b)`
 
- and acted upon as the data type it returns.
+and acted upon as the data type it returns.
 
 ## Type System
 Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing.
