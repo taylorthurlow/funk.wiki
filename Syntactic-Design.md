@@ -83,7 +83,7 @@ Type for holding datasets
 - `<`, `<=` : Less Then / Less then Or Equal to
 - `&&`      : Logical And
 - `||`      : Logical Or
-- '!'       : Logical Not
+- `!`       : Logical Not
 
 ### Scope
 - `{}`
