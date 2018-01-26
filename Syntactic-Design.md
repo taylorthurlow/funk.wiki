@@ -58,27 +58,32 @@ Funk is a case insensitive language in all respects, from reserved words to vari
 Type for holding datasets
 
 > How will `table` work? Like a matrix/multi-dimensional array? We should probably include descriptions for unfamiliar data types. - Jordan
+
+
 > A table functions as a multi-dimensional array and is declared by the format table foo = ({row},{col}) where row and column are ....
 
 ## Operators
 
 ### Arithmetic
-- `=`
-- `+`, `+=`
-- `-`, `-=`
-- `*`, `*=`
-- `/`, `/=`
-- `%`, `%=`
-- `^`, `^=`
+- `=`       : Assignment 
+- `+`, `+=` : Addition / Addition Assignment
+- `-`, `-=` : Subtraction / Subtraction Assignment
+- `*`, `*=` : Multiplication / Multiplication Assignment
+- `/`, `/=` : Division / Division Assignment
+- `%`, `%=` : Modulo / Modulo Assignment
+- `^`, `^=` : Exponent / Exponent Assignment
 - `()`
 
 > Are you guys okay with utilizing an exponent feature? - Jordan
 
 ### Comparators
-- `==`, `!=`
-- `>`, `>=`
-- `<`, `<=`
-- `&&`, `||`
+- `==`      : Equal
+- `!=`      : Not Equal
+- `>`, `>=` : Greater Then / Greater then Or Equal to
+- `<`, `<=` : Less Then / Less then Or Equal to
+- `&&`      : Logical And
+- `||`      : Logical Or
+- '!'       : Logical Not
 
 ### Scope
 - `{}`
