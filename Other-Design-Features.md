@@ -21,7 +21,7 @@
 > Do we want this?
 ### Arrays
 > Do we want this?
-### <Type>
+### Type
 > Add another type to discuss.
 ### Pointer and Reference Variables
 > Do we want this?
