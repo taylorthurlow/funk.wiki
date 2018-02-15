@@ -5,6 +5,7 @@
 ## Scoping
 ### Flexibility
 > Is scope dynamic or static?
+> I'm thinking static unless you guys can think of a good reason for having dynamic scoping.
 ### Blocks
 > How is a block defined? Semantics of blocks (if any)?
 > Pretty sure we decided on using braces (`{}`). Not sure if there is anything to say about semantics. - Jordan
