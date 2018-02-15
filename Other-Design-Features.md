@@ -21,9 +21,11 @@
 > Do we want this?
 ### Arrays
 > Do we want this?
+### <Type>
+> Add another type to discuss.
 ### Pointer and Reference Variables
 > Do we want this?
-### Type Checking and Safety
+### Checking and Safety
 > How do we check safety? Duck typing?
 ### Garbage Collection
 > Built in? Manual?
