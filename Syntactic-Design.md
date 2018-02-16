@@ -20,11 +20,11 @@ Because Funk uses dynamic typing, function definition is fairly simple. Instead 
 ### Calling
 A Funk function is called simply by its name and parameters. For example, a function defined 
 
-`func add(x, y){return x + y;}` 
+`func add(x, y) { return x + y }` 
 
 would be called using 
 
-`add(a,b)`
+`add(a, b)`
 
 and acted upon as the data type it returns.
 
@@ -37,7 +37,7 @@ Funk is a case insensitive language in all respects, from reserved words to vari
 
 That is to say, `IF` is equivalent to the reserved word `if`. 
 
-`int x = 1; int X = x;` would throw an error since `X` was already defined.
+`x = 1; X = x` would throw an error since `X` was already defined.
 
 ## Reserved Words
 
@@ -88,7 +88,7 @@ That is to say, `IF` is equivalent to the reserved word `if`.
 
 ### Scope
 - `{}` : Function and Conditional Scope Identifier
-- `;`  : Newline Indicator
+- `;`  : New expression indicator
 
 ### Parameter Notation
 - `()` : Parameter Space
