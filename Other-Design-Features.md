@@ -36,8 +36,11 @@ Primitives and Structures:
 - `bool`: True/False or 1/0? Type promotion to int?
 - `char`: 16-bit unicode?
 
+> Opinions on doing `int4`, `int8`, through `int64`? Personally I find the words short/long/double annoyingly complicated. --taylor
+
 ### Enumeration Types
 > Do we want this? How is it implemented?
+> I can't think of a reason not to implement it. --taylor
 
 ### Arrays
 > Do we want this? Static or dynamic?
