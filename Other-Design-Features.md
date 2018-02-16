@@ -33,7 +33,14 @@
 ### Arrays
 > Do we want this? Static or dynamic?
 ### Type
-discuss in detail type system, what constitutes a type safe expression? must types be explicitly declared? is type checking done statically or dynamically?
+discuss in detail type system.
+
+what constitutes a type safe expression? 
+
+must types be explicitly declared? 
+
+is type checking done statically or dynamically?
+Funk's type system is dynamic.
 > Add another type to discuss.
 ### Pointer and Reference Variables
 > Do we want this?
