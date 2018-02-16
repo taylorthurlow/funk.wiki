@@ -41,4 +41,5 @@
 ### Garbage Collection
 > Built in? Manual?
 > I'm thinking built in unless interaction with hardware is important to language? - Jordan
-> I think built in would be best since we're an interpreted language
+> 
+>I think built in would be best since we're an interpreted language - Phillip
