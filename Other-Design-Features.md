@@ -43,7 +43,5 @@ Funk's type system is dynamic therefore types do not need to be explicitly decla
 ### Checking and Safety
 > How do we check safety? Duck typing?
 ### Garbage Collection
-> Built in? Manual?
-> I'm thinking built in unless interaction with hardware is important to language? - Jordan
 > 
->I think built in would be best since we're an interpreted language - Phillip
+Garbage Collection will be a built-in feature of Funk that will automatically reclaim memory for reuse. This will allow the programmer to create new objects without worrying about memory management. 
