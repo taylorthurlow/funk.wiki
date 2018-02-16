@@ -88,7 +88,7 @@ That is to say, `IF` is equivalent to the reserved word `if`.
 
 ### Scope
 - `{}` : Function and Conditional Scope Identifier
-- `;`  : New expression indicator
+- `;`  : New inline expression indicator
 
 ### Parameter Notation
 - `()` : Parameter Space
