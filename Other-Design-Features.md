@@ -2,6 +2,7 @@
 ### Memory Allocation
 > Statically or dynamically allocated?
 > I'm thinking dynamically due to the fact that we have dynamic typing and because data sets handled may grow. However, speed sacrifice. What do you guys think? - Jordan
+
 ## Scoping
 ### Flexibility
 > Is scope dynamic or static?
@@ -40,3 +41,4 @@
 ### Garbage Collection
 > Built in? Manual?
 > I'm thinking built in unless interaction with hardware is important to language? - Jordan
+> I think built in would be best since we're an interpreted language
