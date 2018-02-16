@@ -2,14 +2,13 @@
 ### Memory Allocation
 > Statically or dynamically allocated?
 > I'm thinking dynamically due to the fact that we have dynamic typing and because data sets handled may grow. However, speed sacrifice. What do you guys think? - Jordan
+> I think speed sacrifice is OK for the flexibility of being able to change sizes, especially since users will be working w/ so many data structures all the time
 
 ## Scoping
 ### Flexibility
-> Is scope dynamic or static?
-> I'm thinking static unless you guys can think of a good reason for having dynamic scoping.
+> Funk is statically scoped. We wanted to emphasize readability of code here, and for our purposes had no real need for dynamic scoping, especially considering the plethora of drawbacks tied to adopting it.
 ### Blocks
-> How is a block defined? Semantics of blocks (if any)?
-> Pretty sure we decided on using braces (`{}`). Not sure if there is anything to say about semantics. - Jordan
+> We use C-style curly braces to define blocks. While viable alternatives exist, we chose to use the curly brace to define blocks to keep code looking concise while still visibly representing blocks. 
 ### Nesting
 > Discuss nesting rules. 
 ### Variables
@@ -40,6 +39,7 @@ Funk's type system is dynamic therefore types do not need to be explicitly decla
 > Add another type to discuss.
 ### Pointer and Reference Variables
 > Do we want this?
+> No from me, don't think it fits the focus of what our users want to do - Ian
 ### Checking and Safety
 > How do we check safety? Duck typing?
 ### Garbage Collection
