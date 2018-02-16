@@ -37,7 +37,7 @@
 Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing. The dynamic type system helps to lower memory costs by using data types efficiently.
 discuss in detail type system.
 
-Funk's type system is dynamic therefore types do not need to be explicitly declared. But Funk does allow the programmer to explicitly assign values to a certain type. A type safe expression includes assigning a value to a variable. But the programmer may specify the type of a variable at any point.
+Funk's type system is dynamic therefore types do not need to be explicitly declared. But Funk benefits from advantages of static type systems as it allows the programmer to explicitly assign values to a certain type. A type safe expression includes assigning a value to a variable. But the programmer may specify the type of a variable at any point, this can 
 
 > Add another type to discuss.
 ### Pointer and Reference Variables
