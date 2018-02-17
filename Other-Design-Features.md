@@ -1,9 +1,7 @@
 ## Storage
 
 ### Memory Allocation
-> Statically or dynamically allocated?
-> I'm thinking dynamically due to the fact that we have dynamic typing and because data sets handled may grow. However, speed sacrifice. What do you guys think? - Jordan
-> I think speed sacrifice is OK for the flexibility of being able to change sizes, especially since users will be working w/ so many data structures all the time
+Because Funk's goal is to make processing large volumes of data easier for programmers, memory is dynamically allocated. Funk programmers will not have to worry about tedious tasks such as manual type conversion or duplicating tables just to add a single row.
 
 ## Scoping
 
@@ -17,8 +15,9 @@ We use C-style curly braces to define blocks. While viable alternatives exist, w
 > Discuss nesting rules. 
 
 ### Variables
-> Semantics of constants and globals.
-> Since we are using a functional language and variables are immutable, technically all variables are constants right? - Jordan
+A true functional language, Funk features only immutable variables, thus all variables are automatically constant. This design choice was made to encourage thread-safety, an important quality in functional programming.
+> Also discuss globals.
+> Do you guys agree with the above?  
 
 ### Declaration
 > Must a variable declaration precede usage?
@@ -28,19 +27,20 @@ We use C-style curly braces to define blocks. While viable alternatives exist, w
 
 ### Primitives
 Primitives and Structures:
-- `int`: 32-bit two's complement integer?
-- `short`: 16-bit two's complement integer?
-- `long`: 64-bit two's complement integer?
-- `float`: 32-bit IEEE 754 floating point number?
-- `double`: 64-bit IEEE 754 floating point number?
+- `int2`: 16-bit two's complement integer
+- `int4`: 32-bit two's complement integer
+- `int8`: 64-bit two's complement integer
+- `float4`: 32-bit IEEE 754 floating point number
+- `float8`: 64-bit IEEE 754 floating point number
 - `bool`: True/False or 1/0? Type promotion to int?
-- `char`: 16-bit unicode?
+- `char`: 16-bit UTF code unit
 
 > Opinions on doing `int4`, `int8`, through `int64`? Personally I find the words short/long/double annoyingly complicated. --taylor
 
 ### Enumeration Types
 > Do we want this? How is it implemented?
 > I can't think of a reason not to implement it. --taylor
+> I'm thinking they're implemented statically
 
 ### Arrays
 > Do we want this? Static or dynamic?
@@ -53,9 +53,7 @@ Funk's type system is dynamic therefore types do not need to be explicitly decla
 > Add another type to discuss.
 
 ### Pointer and Reference Variables
-> Do we want this?
-> No from me, don't think it fits the focus of what our users want to do - Ian
-> Agreed, no point. --taylor
+Neither pointer variables nor reference variables are featured in Funk as they are not relevant to the problem domain.
 
 ### Checking and Safety
 > How do we check safety? Duck typing?
