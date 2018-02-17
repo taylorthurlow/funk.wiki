@@ -1,7 +1,14 @@
 ## Variables
 
 ### Scoping
+Funk is statically scoped. We wanted to emphasize readability of code here, and for our purposes had no real need for dynamic scoping, especially considering the plethora of drawbacks tied to adopting it.
+
 Global variables are supported.
+
+Variable definition must precede usage of the variable due to Funk's dynamically typed nature.
+
+#### Blocks
+We use C-style curly braces to define blocks. While viable alternatives exist, we chose to use the curly brace to define blocks to keep code looking concise while still visibly representing blocks.
 
 ### Immutability
 Since Funk is a purely functional language, any type variable is immutable (think of `const` in C++).
