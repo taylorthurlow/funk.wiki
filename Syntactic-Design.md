@@ -1,4 +1,8 @@
 ## Variables
+
+### Scoping
+Global variables are supported.
+
 ### Immutability
 Since Funk is a purely functional language, any type variable is immutable (think of `const` in C++).
 
@@ -13,6 +17,8 @@ Funk allows for the definition of variables without the need to indicate a data 
 ### Scoping
 As a purely functional language, each function exists in its own scope, one that is outside of the global scope. 
 Since functions aren't allowed to access or modify any outside values, there is no need for them to have such values in scope.
+
+Nested functions, due to their usefulness in functional languages (for example, programming loops) means that nested functions are supported.
 
 ### Definition
 Because Funk uses dynamic typing, function definition is fairly simple. Instead of being identified by a return type, they are identified by the keyword `func`. Furthermore, parameter types do not need to be specified. Example: `func add(x, y)`
@@ -29,8 +35,7 @@ would be called using
 and acted upon as the data type it returns.
 
 ## Type System
-Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing.
-The dynamic type system helps to lower memory costs by using data types efficiently.
+Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing. The dynamic type system helps to lower memory costs by using data types efficiently.
 
 ## Case Sensitivity
 Funk is a case insensitive language in all respects, from reserved words to variables. 
