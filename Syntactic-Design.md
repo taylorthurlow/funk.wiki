@@ -41,9 +41,6 @@ would be called using
 
 and acted upon as the data type it returns.
 
-## Type System
-Funk is dynamically typed. This is done to keep front-load memory costs down, something especially important for a language intended for data processing. The dynamic type system helps to lower memory costs by using data types efficiently.
-
 ## Case Sensitivity
 Funk is a case insensitive language in all respects, from reserved words to variables. 
 
