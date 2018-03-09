@@ -28,12 +28,12 @@ Since functions aren't allowed to access or modify any outside values, there is 
 Nested functions, due to their usefulness in functional languages (for example, programming loops) means that nested functions are supported.
 
 ### Definition
-Because Funk uses dynamic typing, function definition is fairly simple. Instead of being identified by a return type, they are identified by the keyword `func`. Furthermore, parameter types do not need to be specified. Example: `func add(x, y)`
+Because Funk uses dynamic typing, function definition is fairly simple. Instead of being identified by a return type, they are identified by the keyword `funk`. Furthermore, parameter types do not need to be specified. Example: `funk add(x, y)`
 
 ### Calling
 A Funk function is called simply by its name and parameters. For example, a function defined 
 
-`func add(x, y) { return x + y }` 
+`funk add(x, y) { return x + y }` 
 
 would be called using 
 
